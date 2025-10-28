@@ -1,2 +1,4 @@
-# python-education-hub
-A curated collection of Python educational resources, books, and PDFs to master Python programming
+Python Education Hub
+
+This repository contains free books, PDFs, and notes to help master Python.
+
